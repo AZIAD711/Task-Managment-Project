@@ -48,7 +48,10 @@ form{
     margin-bottom: 20px;
 
     .email-input,
-    .password-input{
+    .password-input,
+    .phone-input,
+    .name-input
+    {
         display: flex;
         align-items: center;
         gap: 14px;
