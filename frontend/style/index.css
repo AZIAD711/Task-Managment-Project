@@ -1,0 +1,128 @@
+/* DEFUALT STYLE */
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+text-decoration: none;
+}
+/* SELECTION STYLE */
+::selection{
+    background-color: #195D46;
+    color: aliceblue;
+}
+/* BODY STYLE */
+body{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+/* FORM STYLE */
+form{
+    display: flex;
+    flex-flow: column wrap;
+    gap: 20px;
+    padding: 80px;
+    border-radius: 10px;
+    border: solid 2px #195D46;
+    box-shadow:2px 2px 2px #195D46;
+    align-items: center;
+    text-align: center;
+    /* HEADING OF FORM STYLE */
+    .head-form{
+        display: flex;
+        flex-flow: column;
+        img{
+            height: 100px;
+            width: 240px;
+            object-fit: contain;
+        }
+    }
+    /* INPUTS FROUP STYLE */
+.inputs-group{
+    display: flex;
+    flex-direction: column;
+    gap: 33px;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    .email-input,
+    .password-input{
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        box-sizing: border-box;
+        width: 100%;
+        height: 44px;
+        padding: 0 12px;
+        background: #fff;
+        border: 2px solid #195D46;
+        box-shadow:2px 2px 2px #195D46;
+        width: 100%;
+        border-radius: 8px;
+        box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+
+        img{
+            width: 20px;
+            height: 20px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        input{
+            flex: 1;
+            min-width: 0;
+            border: none;
+            outline: none;
+            background: transparent;
+            font-size: 14px;
+            width: 280px;
+            
+        }
+
+        &:focus-within{
+            box-shadow: 0 0 0 3px rgba(25, 93, 70, 0.25);
+        }
+    }
+}
+/* FORGET PASSWORD LINK */
+.rigth-side{
+    align-self: flex-end;
+    color: #195D46;
+    margin-bottom: 10px;
+}
+.rigth-side:hover{
+    text-decoration: underline;
+}
+/* LOGIN BUTTON STYLE */
+button{
+    background-color: #195D46;
+    color: white;
+    font-size: medium;
+    font-weight: bolder;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    box-shadow:2px 2px 2px #195D46;
+    transition-duration: 0.5s;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #0e7e59;
+}
+/* CREATE ACCOUNT LINK*/
+p{
+    a{
+        color: #195D46;
+        font-weight: bolder;
+    }
+    a:hover{
+        text-decoration: underline;
+
+    }
+}
+}
