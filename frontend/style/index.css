@@ -98,8 +98,8 @@ form{
 .rigth-side:hover{
     text-decoration: underline;
 }
-/* LOGIN BUTTON STYLE */
-button{
+/* BUTTON STYLE */
+button,.btn-group button{
     background-color: #195D46;
     color: white;
     font-size: medium;
@@ -116,6 +116,21 @@ button{
 }
 button:hover{
     background-color: #0e7e59;
+}
+.btn-group{
+    display: flex;
+    flex-flow: column wrap;
+    gap: 10px;
+    width: 60%;
+    .grey{
+        background-color: #918D8D;
+        box-shadow:2px 2px 2px #f6f7f6;
+        transition-duration: 0.5s;
+        cursor: pointer;
+    }
+    .grey:hover{
+        background-color: #b8b7b7;
+    }
 }
 /* CREATE ACCOUNT LINK*/
 p{
